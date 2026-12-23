@@ -44,5 +44,10 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 
-# Widget Preview related
-.widget_preview/
+# 비밀값 — API 키·비밀번호는 저장소에 넣지 않는다 (가이드 6장)
+.env
+.env.*
+!.env.example
+
+# json-server
+server/node_modules/
